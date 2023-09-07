@@ -1,3 +1,4 @@
+import utils.session
 from sqlalchemy import create_engine
 import sqlalchemy
 import urllib.parse
